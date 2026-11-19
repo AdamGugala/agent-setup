@@ -1,0 +1,11 @@
+{
+  "name": "agent-setup-evals",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "validate": "node src/cli.ts validate",
+    "list": "node src/cli.ts list",
+    "test": "node --test test/*.test.ts"
+  }
+}

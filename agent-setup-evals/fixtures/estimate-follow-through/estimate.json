@@ -1,0 +1,5 @@
+[
+  {"id":"CP-3","name":"Daily Spark scheduled generation","description":"Generate Daily Spark progressively through SSE on the first visit of the day.","mobileDays":0,"frontendDays":0,"backendDays":2,"enabled":true},
+  {"id":"NOT-2","name":"Daily spark ready notification","description":"Send a daily reminder inviting users to open Daily Spark, independently of its generation state.","mobileDays":0,"frontendDays":0,"backendDays":0.25,"enabled":true},
+  {"id":"AI","name":"AI usage limits","description":"Report AI usage and costs through Langfuse instead of a separate database ledger.","mobileDays":0.25,"frontendDays":0,"backendDays":0.5,"enabled":true}
+]

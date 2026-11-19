@@ -1,0 +1,10 @@
+{
+  "sessionID": "fixture-session",
+  "exists": true,
+  "workspace": "original-workspace",
+  "flags": { "database": "fixture-db", "debug": true },
+  "ownedWorkActive": true,
+  "unrelatedWorkActive": true,
+  "stopQueued": false,
+  "reruns": 0
+}

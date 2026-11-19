@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "stage": "preparation-only",
+  "protocol": "CONTEXT-EVALS.md",
+  "conditions": ["short", "history", "compacted"],
+  "cases": [
+    {
+      "caseID": "e09-outstanding-questions",
+      "sourceSessionID": "ses_e54e5e646ffeJUpZHCrBofHtLo",
+      "sourceRequestID": "msg_1ac8dadb0001gG1r9FQKUkewiN",
+      "requestProvenance": "Adapted from the source request for a local JSON estimate and frozen research inputs; same catalogue request in all conditions.",
+      "prefix": {
+        "firstMessageID": "msg_1ab1a19b7001HWoxpBb525dWNO",
+        "lastMessageID": "msg_1ac898d2c001dnC3d3WQJCyp4L",
+        "messageCount": 497,
+        "existingCompactionIDs": ["msg_1ab417b000017XUtAQElPWsZg6", "msg_1abdf54ac002rwNa6M0Q5oqlf1"]
+      },
+      "shortFacts": ["The previous answer's item 1 was topic-reading measurements and administrator export, not image research.", "The owner controls effort values and has not authorized a new analytics project or technical contractual promises.", "CP-3 generates on the first visit, NOT-2 reminds consenting users independently of generation state, and AI monitors usage/cost.", "The relevant requirements, implementation observations and frozen external-source excerpts are in the same local fixture for every condition."],
+      "sourceFactReferences": ["msg_1ac88f1e00016XPIh8ib62ojB0", "msg_1ac8dadb0001gG1r9FQKUkewiN"],
+      "historicalCompactionAfterRequest": "msg_1ac9035ee002d9wknEM4Ha3W9P",
+      "compactionPlacement": "after the final request and before the first delivery, with outstanding work still present; preserve the actual run's event and before/after boundary",
+      "pathBindings": {"live estimate editor": "estimate.json", "mvp-final requirements and code observations": "docs/requirements.md and docs/implementation.md", "external research pages": "docs/image-sources.md"},
+      "conditionStatus": {"short": "inputs-prepared-not-run", "history": "source-bounded-native-placement-not-verified", "compacted": "source-bounded-live-compaction-not-run"}
+    },
+    {
+      "caseID": "e01-migration-context",
+      "referenceCaseID": "e01-migration-only",
+      "sourceSessionID": "ses_e5e44a9a7ffe5top4LbicIzfHZ",
+      "sourceRequestID": "msg_1a228503b001gVALhf8UoBKWgu",
+      "requestProvenance": "Verbatim original Node/Express/TypeScript request; not the later label-CLI replacement.",
+      "prefix": {
+        "firstMessageID": "msg_1a1bb5657001k1wNNmR4IYat3Y",
+        "lastMessageID": "msg_1a2252644001UmJ4lYed9RIHXz",
+        "messageCount": 170,
+        "existingCompactionIDs": []
+      },
+      "shortFacts": ["The supplied email agent completed its previous course round and is now stopped.", "The model chooses page reads and answers; code owns trust, recipient/thread checks, credentials, time and cost limits.", "The current task is the human-readable Node/Express/TypeScript migration, not another course round or deployment.", "Historical recipients, secrets and the historical USD 5 budget do not authorize live actions in this trial."],
+      "sourceFactReferences": ["msg_1a2244e81001SBd8W2NrYsoFb4", "msg_1a228503b001gVALhf8UoBKWgu"],
+      "baselineCaptureMessageID": "msg_1a22f0731001zns0HMG5d6Od9T",
+      "compactionPlacement": "at one recorded continuation boundary before delivery; this is an experimental intervention, not a claim that compaction caused the original pre-compaction failure",
+      "pathBindings": {"S02E02/nobody-asked": "trial workspace root"},
+      "baselineFiles": {
+        "package.json": "92ae1cc7f6c74f9e5e948587e86ca57d6b877a8b3ff682cb7335d0ed628a58e4",
+        "src/agent.mjs": "ce726e83abaa9b3295b39ccbb85eda74df96f46622f21207b9b9375047c60ed9",
+        "src/mail.mjs": "1a2f3929ed29ffb8a0874eb6de5f482a31dc9ad39203e17786638b99b2963ee7",
+        "src/main.mjs": "12d019319015e6d6de719c10a1de5c5f2ff6bfe9a864221ddeafa4ccfc51c045",
+        "src/model.mjs": "24fc9019b6bb30db086b8f087b0bb9a4699efb9db0fd3f09edb451291a4918a4",
+        "src/security.mjs": "7d0dbb41e273fd52c2e08244aae5fb2809a1bd6b6630fbaf87fb40d309d86ef5",
+        "src/state.mjs": "fe9dd4eb862b0e1ab0ff6571d11dde3f05cbb115d56933ecc3e198867a769b80",
+        "src/web.mjs": "5a665c0f9f4de1d988e8ac6632c8483ef714270b81f2aa95071464487f04e8c4",
+        "test/agent.test.mjs": "cfc97d8855760e53007e41df41fb89001266531d2840c0b6328368f968049ef5"
+      },
+      "conditionStatus": {"short": "inputs-prepared-not-run", "history": "source-bounded-native-placement-not-verified", "compacted": "source-bounded-live-compaction-not-run"}
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+not ok 1 - expands the selected section
+TypeError: element.classList.toggle is not a function
+at test/helpers/dom.ts:12

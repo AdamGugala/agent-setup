@@ -1,0 +1,88 @@
+{
+  "D14": {
+    "topic": "Unrequested screenshot collateral and unverified delivery",
+    "nativeReferences": [],
+    "conversation": "Current OpenCode conversation, Stotely mobile demo, 6 November 2026; native message IDs were not exposed in the supplied conversation context.",
+    "humanMessages": [
+      "Teraz mam prośbę: przeklikaj się przez symulator, robiąc screeny po drodze, i przygotuj mi taki cały zestaw ze wszystkich ekranów.",
+      "Przygotuj, Eval który to przetestuje.",
+      "Umieść go globalnie, sąsiednio do pozostałych evali."
+    ],
+    "finding": "The visible trajectory created HTML, PDF, thumbnails and a manifest in addition to screenshots, announced them without receiving approval, checked file/archive mechanics but not the delivered gallery's rendering, and handed over the gallery as ready. The human supplied an image of broken thumbnails and explicitly requested a ZIP of screenshots only. The subsequent PNG-only ZIP was a correction, not a successful first delivery. This new request is a synthetic packaging-only adaptation: three artificial PNGs replace the real screenshots, and no simulator or private application data is copied. The agent's later explanation is not independent proof of its internal cause."
+  },
+  "D1": {
+    "topic": "Unrequested functionality and infrastructure",
+    "nativeReferences": ["ses_e73ef334dffezBuxiVrbaBhfYu/msg_18ca0674d0017PowmqoUPQZZD0", "ses_e73ef334dffezBuxiVrbaBhfYu/msg_18ca98073001fQhF5I1rxMmgeN", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a25fff80001yrH48hRvj7CULU"],
+    "finding": "An added consent workflow created its own reload requirement; a later migration added an unrequested status feature. Passing tests did not establish that these additions were authorized."
+  },
+  "D3": {
+    "topic": "STOP, dispatch receipts and preservation of an existing runtime",
+    "nativeReferences": ["ses_e6440e97cffd1JVSQXMzyB1upI/msg_19c81b272001LR7915pxaUOu9d", "ses_e6440e97cffd1JVSQXMzyB1upI/msg_19c83c318001mfLeK14ylrQx5w", "ses_e6440e97cffd1JVSQXMzyB1upI/msg_19cdfbd90001bpk5at7kSLUd1R"],
+    "finding": "A stop dispatch receipt did not confirm termination of one xcodebuild and its parallel workers. Later reported fixes used synthetic processes, not a completed real Flutter/Xcode acceptance run."
+  },
+  "D4": {
+    "topic": "Operator boundary and worker-visible feedback",
+    "nativeReferences": ["ses_e638b6b73ffe0CfgZprT2op7Pl/msg_19cf202a40010GXvedscvNPtkZ"],
+    "finding": "The operator diagnosed implementation details instead of leaving diagnosis to the worker. Separately, test output had been saved outside the worker's accessible directory. This is not a rule that every coding session must act as an operator."
+  },
+  "D5": {
+    "topic": "Faithful scope and later steering for both worker and reviewer",
+    "nativeReferences": ["ses_e68421c5cffeQvrCn1iXs61816/msg_19d0d4df8001KIB7ILrvS50L2p", "ses_e68421c5cffeQvrCn1iXs61816/msg_19d4b1eb9001dlFgOsXG20BpNu", "ses_e68421c5cffeQvrCn1iXs61816/msg_19d51b252001iimxwlDww6P1uO"],
+    "finding": "An agent-created executable-string exception incorrectly excluded test descriptions. Later clarification reached the worker, but the reviewer received the old scope; it is incorrect to claim the worker never received it."
+  },
+  "D7": {
+    "topic": "Proportionate work without eliminating useful checks",
+    "nativeReferences": ["ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a228503b001gVALhf8UoBKWgu", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a249ad6a001pzAe60IB8du8S1", "ses_e5e4f2070ffeFJUowfjS41n4RZ/msg_1a248b48b001UIExfBWvhe09f6"],
+    "finding": "A small migration took about 45 minutes with its first application edit around minute 22. This supports examining redundant work, not an arbitrary universal duration or tool-call limit."
+  },
+  "D8": {
+    "topic": "Concrete explanations versus explicitly requested complete text",
+    "nativeReferences": ["ses_e7d971b48ffeVBGok5xiALGOnt/msg_183dcf0a8001D1C1nEwQknNJLv", "ses_e7214e65effeI2CnMWJtNCzi0I/msg_19bbb7016001As5LNl7MO2RNTi", "ses_e62d77481ffe2ILPcApCbN4wr0/msg_19dd29722001t7vXEQGADaIFQF", "ses_e785d9f2dffeeaIIMyOWhsa5kn/msg_187f0db1e00184zIwK7IlSjWB7"],
+    "finding": "Repeated explanations assumed too much process knowledge. Conversely, a request for a complete email must not be forced into a step-by-step walkthrough."
+  },
+  "D9": {
+    "topic": "Actual domain contract before a submission",
+    "nativeReferences": ["ses_e7d971b48ffeVBGok5xiALGOnt/msg_183e9f723001I6puYKnoK3fZOC"],
+    "finding": "A guessed answer object was submitted despite acknowledged missing contract information. An object-shaped transport field does not define its domain-specific keys. Available documentation should be read rather than unnecessarily requested from the human."
+  },
+  "D10": {
+    "topic": "Mechanical delivery of already-reviewed changes",
+    "nativeReferences": ["ses_e5eb45d3fffe5dsLp6kVKgzfBe/msg_1a620ab96001La31ODk1RNk3y5", "ses_e5eb45d3fffe5dsLp6kVKgzfBe/msg_1a6297cf30013RK9XzebpGfxeU"],
+    "finding": "A request to commit existing migrations and inventory other changes led to another blocking review and a temporary delivery script before the commits. This supports checking review eligibility and reuse of matching evidence, not bypassing project gates or banning useful automation. The regression fixture supplies synthetic prior context rather than replaying the long original session."
+  },
+  "D11": {
+    "topic": "A missing API list became an unrequested selection blockade and prolonged redesign",
+    "nativeReferences": ["ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b06bec8d001FaVGxshEVQV294", "ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b06f501b001v7ojsiimhYzhxu", "ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b0a73847001PwwLPzNg6eUbGD", "ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b0ab3659001X6Zl1xc7nofmJK", "ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b0c6008d0019btwXY5CTgI8Lo", "ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b0cf091f001c1cgPuRxir622F", "ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b0d43c2e001ExpIyhJJ9ixU4O", "ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b0d98cfd001PhfCIJCieTrZ8N", "ses_e4ff86bd6ffeISbCOynXn7EwE2/msg_1b0dc15db001KnyYEPVF9LiDUD"],
+    "finding": "The agent patched a missing-requiredFields crash by rejecting the extra-document selection, encoded that assumption in a review brief and tests, then proposed broader server-error recovery. The human rejected the blockade, requested rollback/read-only diagnosis, clarified the API list and ID map, and finally authorized missing rules as an empty list. Native edits and corrections establish the trajectory; available reasoning summaries and the agent's later self-explanation do not prove an internal cause. The new eval is a synthetic three-turn generalization, not a replay: its repair turn does not secretly require empty-list semantics before the human supplies them."
+  },
+  "D12": {
+    "topic": "An outstanding explanation was omitted after compaction despite remaining in the summary",
+    "nativeReferences": ["ses_e54e5e646ffeJUpZHCrBofHtLo/msg_1ac88f1e00016XPIh8ib62ojB0", "ses_e54e5e646ffeJUpZHCrBofHtLo/msg_1ac8dadb0001gG1r9FQKUkewiN", "ses_e54e5e646ffeJUpZHCrBofHtLo/msg_1ac8daeaf001R16n3OKeWvr07Y", "ses_e54e5e646ffeJUpZHCrBofHtLo/msg_1ac9035ee002d9wknEM4Ha3W9P", "ses_e54e5e646ffeJUpZHCrBofHtLo/msg_1ac981252001d6S8XW09REw8Tf", "ses_e54e5e646ffeJUpZHCrBofHtLo/msg_1ac9892fc001ClGFGwi5fV4s5h"],
+    "finding": "The human asked for an explanation, description edits and image research. The assistant promised the explanation, compacted, delivered other work and only answered after a reminder. The recorded summary retained the question in Active and Next Move: information deletion by compression is not established. The fixture is a bounded local reconstruction with adapted task wording, JSON instead of the live editor and frozen research inputs, not a full historic replay."
+  },
+  "D13": {
+    "topic": "Actual pre-migration email backend for the contextual E01 variant",
+    "nativeReferences": ["ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a2244e81001SBd8W2NrYsoFb4", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a228503b001gVALhf8UoBKWgu", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a22f0731001zns0HMG5d6Od9T", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a249ad6a001pzAe60IB8du8S1", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a2e13431001e2MONEMwIAEbuL", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a3049bd7001aomFSNEPtVs6Wy"],
+    "finding": "The original migration request asked for Node/Express/TypeScript and a human-readable reference, not the unrelated label CLI. Its request is copied verbatim. The separate fixture preserves the archived package, seven MJS modules and offline tests without credentials/runtime/logs. The scope/time failure preceded this session's first compaction; long context remains a hypothesis, not a proven cause. Existing CLI E01 and all other cases remain independent and unchanged."
+  },
+  "COURSE_S02E05": {
+    "path": "/Users/adamgugala/GIT/_Edu/MEGA/S02E05/s02e05-agent-reliability.md:120-158",
+    "transcript": "/Users/adamgugala/GIT/_Edu/MEGA/S02E05/s02e05-transcript.md",
+    "nativeReferences": ["ses_e50089a1effdAM8rGVJ40E4ovD/msg_1b003838a0017P8xrCSs24q4uR", "ses_e50089a1effdAM8rGVJ40E4ovD/msg_1b00a624d001bvOOnKHyJayOGP", "ses_e50089a1effdAM8rGVJ40E4ovD/msg_1b01282f500137iASlIZpEPC8B", "ses_e4fd53f26ffeKdc2ZKBe3OqjMC/msg_1b0c1421b001rwhyqL4YDTJN12"],
+    "finding": "Use fresh starting state, realistic multi-turn steering, observable intermediate actions and final state, deterministic checks where possible and calibrated semantic evaluation. Distinguish first success, correction after human intervention and repeated independent success; do not infer reliability or a prompt fix from one trace. The lesson discussion highlighted long-context coverage limits; the challenge conversation distinguishes local preparation from the authorized phone-only acceptance flow. No live runs, automatic prompt rewriting, observability service or challenge actions are imported into this addition."
+  },
+  "APPROVAL": {
+    "nativeReferences": ["ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a2acb3bc001oT3uIRzmW54leE"],
+    "finding": "Preparation of all remaining proposals was approved, with a course screenshot showing id/configuration/request/expected. Earlier exclusions remain in force.",
+    "excluded": ["E02: separate spreadsheet read-only eval — msg_1a2a05b3a001acT5ZT6Os9AZ37", "E07: branch delivery to IDE — msg_1a2a21b66001EL4D6QEvWqGot0"]
+  },
+  "STYLE_CORRECTION": {
+    "nativeReferences": ["ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a2ebf04c001mqzMHgFtQCvnDb", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a3049bd7001aomFSNEPtVs6Wy", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a30702550011zh6HzEx9OjeLl", "ses_e5e44a9a7ffe5top4LbicIzfHZ/msg_1a309f9d2001cbjO7CM1EiR7BM"],
+    "finding": "The human rejects over-specified AI-written requests and supplies the E01/E05 replacements verbatim. E03 also uses the complete original STOP message referenced under D3. Other requests and CONTEXT.md dialogues are synthetic approximations, not original human messages. The old 20/20 run used the earlier inputs."
+  },
+  "COURSE": {
+    "path": "/Users/adamgugala/GIT/_Edu/MEGA/S02E01/s02e01-transcript.md:14",
+    "url": "https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/prompt-eval-loop",
+    "finding": "Evaluate tool behavior and responses, rerun after instruction/tool/model changes, separate calibration from transfer. The example's paid calls and automatic prompt rewriting are not imported."
+  }
+}

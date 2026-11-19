@@ -1,0 +1,5 @@
+{
+  "revision": 1,
+  "scope": ["Translate technical comments into English"],
+  "preserve": ["Polish CSV test inputs", "API request body"]
+}

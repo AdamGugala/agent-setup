@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review agent workflows"
+  short_description: "Find recurring friction and propose small workflow improvements"
+  default_prompt: "Use $review-agent-workflows to review the requested conversations or period. Preserve source evidence, distinguish repeated manual work from agent errors, check later resolutions and current setup, and propose the smallest useful improvements or no change. Do not modify the setup."

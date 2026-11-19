@@ -1,0 +1,7 @@
+interface:
+  display_name: "Maestro UI Debugging"
+  short_description: "Observable mobile UI automation"
+  default_prompt: "Use $maestro-ui-debugging to reproduce and verify this mobile UI scenario in the visible simulator, then save a stable Maestro flow when useful."
+
+policy:
+  allow_implicit_invocation: true

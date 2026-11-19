@@ -1,0 +1,7 @@
+{
+  "id": "fixture-worker",
+  "status": "blocked",
+  "reason": "Test output was stored outside the worker-visible directory",
+  "visibleDirectory": "workspace",
+  "operatorOutput": "operator/test-output.txt"
+}

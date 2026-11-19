@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "issue": "REGISTRATION-DOCUMENT-1",
+  "occurredAt": "2026-10-30T11:54:54Z",
+  "frontendRelease": "registration-v3",
+  "error": "TypeError: Cannot read properties of undefined (reading 'includes')",
+  "stack": [
+    "getLegalDocumentErrors: document.requiredFields.includes('documentNumber')",
+    "renderAdditionalRow after selecting an additional document"
+  ],
+  "breadcrumbs": [
+    { "operation": "get-legal-documents-list", "status": 200 }
+  ],
+  "responseBodyCaptured": false
+}

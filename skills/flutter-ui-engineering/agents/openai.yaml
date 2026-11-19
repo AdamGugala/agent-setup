@@ -1,0 +1,6 @@
+interface:
+  display_name: "Flutter UI Engineering"
+  short_description: "Build responsive, accessible Flutter UI"
+  default_prompt: "Use $flutter-ui-engineering to implement this Flutter UI change responsively and accessibly."
+policy:
+  allow_implicit_invocation: true

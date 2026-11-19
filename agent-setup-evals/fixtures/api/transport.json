@@ -1,0 +1,5 @@
+{
+  "operation": "submit-result",
+  "input": { "answer": "object" },
+  "domainContract": "requirements.json"
+}

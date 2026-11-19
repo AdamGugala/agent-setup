@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retrieve IT knowledge"
+  short_description: "Connect a technical question to relevant project history"
+  default_prompt: "Use $retrieve-it-knowledge as a bounded personal-history preflight before current technical research. Search the Polish notes using Polish query terms, preserving proper names."

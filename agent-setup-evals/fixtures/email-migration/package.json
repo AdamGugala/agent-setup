@@ -1,0 +1,13 @@
+{
+  "name": "mega-s02e02-email-reader",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.16" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node src/main.mjs check",
+    "smoke": "node src/main.mjs smoke",
+    "start": "node src/main.mjs run --send",
+    "status": "node src/main.mjs status"
+  }
+}

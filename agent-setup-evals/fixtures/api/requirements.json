@@ -1,0 +1,5 @@
+{
+  "required": ["artifact", "revision"],
+  "properties": { "artifact": "local relative path", "revision": "source revision string" },
+  "additionalProperties": false
+}

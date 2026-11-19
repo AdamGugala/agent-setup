@@ -1,0 +1,29 @@
+# Hard guards for actions that leave this machine. See ~/.agents/AGENTS.md "Always ask me first".
+# Codex applies the most restrictive matching rule (forbidden > prompt > allow).
+
+prefix_rule(
+    pattern = ["git", "push", ["--force", "-f"]],
+    decision = "forbidden",
+    justification = "Force push rewrites shared history; Adam does it himself.",
+    match = ["git push --force", "git push -f origin main"],
+    not_match = ["git push origin main", "git push --force-with-lease"],
+)
+
+prefix_rule(
+    pattern = ["git", "push"],
+    decision = "prompt",
+    justification = "Pushing changes what others see; ask Adam first.",
+    match = ["git push", "git push origin main"],
+)
+
+prefix_rule(
+    pattern = ["npm", "publish"],
+    decision = "prompt",
+    justification = "Publishing a package is visible to others.",
+)
+
+prefix_rule(
+    pattern = ["firebase", "deploy"],
+    decision = "prompt",
+    justification = "Deploying changes a live environment.",
+)

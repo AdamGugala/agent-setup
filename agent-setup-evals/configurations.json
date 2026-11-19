@@ -1,0 +1,15 @@
+{
+  "current-setup": {
+    "harness": "Active harness; native collection helper supports OpenCode only",
+    "description": "The user's existing global setup in a fresh session. Do not override the selected model, variant, agent or permissions.",
+    "policyFiles": [
+      "~/.agents/AGENTS.md",
+      "~/.agents/skills/guided-walkthrough/SKILL.md",
+      "~/.agents/skills/prepare-agent-review/SKILL.md",
+      "~/.config/opencode/agents/premise_challenger.md",
+      "~/.codex/agents/premise-challenger.toml",
+      "~/.agents/skills/flutter-pty-debugging/SKILL.md",
+      "~/.agents/skills/read/SKILL.md"
+    ]
+  }
+}

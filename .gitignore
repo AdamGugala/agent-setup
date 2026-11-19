@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Local backups of earlier setup changes (old copies of harness configs)
+backups/
+
+# Skills synced by the Claude desktop app (generated, not authored here)
+skills/synced/
+
+# Old zip copy of an imported package
+skills/Archive.zip
+
+# Eval run outputs and dependencies (also in agent-setup-evals/.gitignore)
+agent-setup-evals/runs/
+node_modules/
+
+# Contains private host details (tailnet name, IP, account)
+skills/mac-studio-ssh/

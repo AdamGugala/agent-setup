@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guided walkthrough"
+  short_description: "Discuss one topic or manual check at the human's pace"
+  default_prompt: "Use $guided-walkthrough to explain or review one topic at a time. Use a supported native question tool when available, otherwise wait in chat. Answer questions within the current topic and advance only when the human chooses. Keep authorized analysis and automated tests autonomous; never confuse moving on with acceptance or a passed manual check."

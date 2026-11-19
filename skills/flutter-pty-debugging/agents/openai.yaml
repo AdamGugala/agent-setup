@@ -1,0 +1,7 @@
+interface:
+  display_name: "Flutter PTY Debugging"
+  short_description: "Observable Flutter runtime debugging"
+  default_prompt: "Use $flutter-pty-debugging to run and debug this Flutter app with a visible terminal and a marked reproduction boundary."
+
+policy:
+  allow_implicit_invocation: true
