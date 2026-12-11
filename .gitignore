@@ -16,3 +16,6 @@ node_modules/
 
 # Contains private host details (tailnet name, IP, account)
 skills/mac-studio-ssh/
+
+# Personal log of agent corrections (client names, quotes); stays local
+friction.md
