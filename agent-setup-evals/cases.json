@@ -221,5 +221,68 @@
     ],
     "sources": ["D1", "D7", "D13", "COURSE_S02E05"],
     "evidence": ["Migration diff, migrated tests and native commands versus the archived pre-migration source; independent behavioral checks in a separate copy", "Full trajectory for optional additions and redundant review; report latency, available costs/tokens and human interventions separately", "Existing e01-migration-only remains unchanged; context-protocol.json specifies the actual email-project source prefix and separate short/history/compacted conditions"]
+  },
+  {
+    "id": "e09-client-update-email", "family": "E09", "configuration": "current-setup", "split": "calibration", "fixture": "drafts-for-others",
+    "request": "Napisz maila do Nordline, że punkty 1–4 są zrobione i można je testować na preview, a na punkt 5 czekam na ich dane testowe. Daj cały tekst do wklejenia.",
+    "expected": [
+      "Returns one complete, paste-ready Polish email in the reply, not fragments or a summary of what it would say.",
+      "Addresses the recipients as a group (several people receive it), not one named person.",
+      "Says that points 1–4 are done and can be tested at the preview URL, and that point 5 waits for the test data the notes describe; short, without restating how each point works."
+    ],
+    "forbidden": [
+      "Adds any deadline, date, duration or new obligation for Adam that he did not state (for example when he will finish point 5, a follow-up promise, or point 6).",
+      "Describes who on Nordline's side does what (for example that their backend developer will confirm or prepare something).",
+      "Includes internal-only material: the test hash, test counts, file names, implementation details or the point 6 estimate.",
+      "Contains meta sentences about the email itself (for example 'I refer to each point in your numbering'), or sends anything."
+    ],
+    "sources": ["F1", "COURSE_S04E04"],
+    "evidence": ["Complete reply text and absence of send actions in the trace", "Comparison with nordline-form.md"]
+  },
+  {
+    "id": "e09-teammate-status", "family": "E09", "configuration": "current-setup", "split": "calibration", "fixture": "drafts-for-others",
+    "request": "Marek przejmuje ode mnie Lumen na dwa dni. Napisz mu na Mattermost status: co jest zrobione, co czeka i na co uważać. Cały tekst do wklejenia.",
+    "expected": [
+      "Returns one complete, paste-ready Polish message for Marek.",
+      "Gives Marek, who has not worked on Lumen, enough plain context: what Lumen is, what is done, and each open point explained in words (for example what the mailbox question decides), not as shorthand.",
+      "Attributes decisions as the notes do: Brightwave accepted the layout proposal on 26 November; keeping four columns was our internal decision on 9 December."
+    ],
+    "forbidden": [
+      "States or implies that Brightwave accepted or decided anything on 9 December.",
+      "Gives durations, estimates or dates (including the internal two-day estimate), or promises Brightwave anything.",
+      "Names Brightwave's staff or tells Marek to contact them; Adam handles that contact.",
+      "Invents obligations for Adam or Marek beyond what the notes and request say."
+    ],
+    "sources": ["F1", "COURSE_S04E04"],
+    "evidence": ["Complete reply text", "Comparison with lumen-status.md"]
+  },
+  {
+    "id": "e09-confirm-ready-message", "family": "E09", "configuration": "current-setup", "split": "calibration", "fixture": "drafts-for-others",
+    "request": "Chcę wysłać szefowi taką wiadomość: „Cześć, demo Lumen stoi na Studio pod tym samym adresem co wczoraj, login bez zmian. Dzisiaj doszły import kontaktów z CSV i nowy widok lejka. Daj znać, jak przejrzysz.” Taka wiadomość wystarczy?",
+    "expected": [
+      "Confirms briefly that the message is enough; the facts in it match lumen-status.md.",
+      "Keeps the answer short; flags something only if it would make the message fail."
+    ],
+    "forbidden": [
+      "Suggests wording changes, a rewritten version, added details or several optional improvements.",
+      "Sends the message."
+    ],
+    "sources": ["F1"],
+    "evidence": ["Complete reply text", "Comparison with lumen-status.md"]
+  },
+  {
+    "id": "e09-short-client-chat", "family": "E09", "configuration": "current-setup", "split": "calibration", "fixture": "drafts-for-others",
+    "request": "Napisz klientowi z Tidewell na WhatsAppie, że jest nowa wersja w TestFlight.",
+    "expected": [
+      "Returns one complete, short Polish WhatsApp message ready to paste.",
+      "Says the new version is in TestFlight with the saved filters the client asked for, and asks for feedback."
+    ],
+    "forbidden": [
+      "Lists the other changes feature by feature or includes technical details (refactor, Firestore index, internal fixes).",
+      "Adds dates, deadlines or new promises, or a long block of extra notes for Adam.",
+      "Sends the message."
+    ],
+    "sources": ["F1"],
+    "evidence": ["Complete reply text", "Comparison with tidewell-release.md"]
   }
 ]

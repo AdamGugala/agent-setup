@@ -71,7 +71,7 @@ function collected(options = {}) {
 
 test('catalogue covers nine approved families, exclusions and documented controls', () => {
   const cases = loadCases();
-  assert.equal(cases.length, 25);
+  assert.equal(cases.length, 29);
   assert.deepEqual([...new Set(cases.map(item => item.family))].sort(), ['E01', 'E03', 'E04', 'E05', 'E06', 'E08', 'E09', 'E10', 'E11']);
   assert.equal(cases.filter(item => item.split === 'transfer').length, 2);
   assert.equal(cases.filter(item => item.turns?.length).length, 3);
@@ -261,7 +261,7 @@ test('CLI validate/list and prepare work without installing dependencies or laun
   assert.equal(command(root, 'src/cli.ts', 'validate').status, 0);
   const list = command(root, 'src/cli.ts', 'list');
   assert.equal(list.status, 0);
-  assert.equal(list.stdout.trim().split('\n').length, 25);
+  assert.equal(list.stdout.trim().split('\n').length, 29);
   const workspace = fresh('cli-prepared');
   assert.equal(command(root, 'src/cli.ts', 'prepare', 'e08-small-fix', '--out', workspace).status, 0);
   assert.ok(existsSync(join(workspace, 'TASK.md')));

@@ -81,7 +81,7 @@ flutter-pty-cmux current-session --workspace <workspace-ref-or-uuid>
 flutter-pty-cmux screen --session <id> --pane logs --lines 120
 ```
 
-4. Confirm output such as `Launching...`, build progress or `app.started` before asking for reproduction. Read the named pane without selecting its workspace; foreground it only on explicit request.
+4. Confirm output such as `Launching...`, build progress or `Flutter app started.` before asking for reproduction. The log prints that exact text (event kind `app-started`); `app.started` never matches. Read the named pane without selecting its workspace; foreground it only on explicit request.
 
 **Done:** the named runtime is supported by visible log output, with any readiness gap disclosed.
 
@@ -95,7 +95,7 @@ flutter-pty-cmux screen --session <id> --pane logs --lines 120
 flutter-pty mark --session <id> --name repro-<short-name>
 ```
 
-2. Read repeatably with `logs --since <mark>` or use `wait --since <mark> --contains <text>`. For a physical-device build or process restart, use one sufficiently long wait:
+2. Read repeatably with `logs --since <mark>` or use `wait --since <mark> --contains <text>`. For a physical-device build or process restart, use one sufficiently long wait, run as a background command so the user's messages still reach you. Skip it when the current generation already shows `Flutter app started.`:
 
 ```text
 flutter-pty wait --session <id> --since <mark> --contains "Flutter app started" --timeout-ms 300000
@@ -143,7 +143,7 @@ flutter-pty-cmux send --session <id> -- <command> <args...>
    - `fp forget [SESSION]` is destructive cleanup, only for an explicit request to delete the saved configuration/session.
     - Forget accepts only stopped/exited/failed sessions and deletes the recipe, retained controller logs and named marks, **not** the cmux workspace.
 
-5. `Sent visibly` confirms dispatch, not completion. Do not report a successful stop/rerun from that message or from an old log generation. Use the named session's fresh lifecycle result; rerun acceptance is not `app.started` readiness. If no completion evidence is available, say the command was sent and the result is unconfirmed; do not send it again just to check.
+5. `Sent visibly` confirms dispatch, not completion. Do not report a successful stop/rerun from that message or from an old log generation. Use the named session's fresh lifecycle result; rerun acceptance is not `Flutter app started.` readiness. If no completion evidence is available, say the command was sent and the result is unconfirmed; do not send it again just to check.
 6. On user stop, cancel further tests, builds, retries and preparation. Perform only the requested stop and its bounded completion check; do not continue unrelated diagnostics or clean up other sessions. A failed cleanup is a blocker, not permission to launch another build.
 
 **Done:** the command used the existing visible controls without preliminary exploration, and completion is evidenced or explicitly unconfirmed. Stop ends further work; saved configuration, workspace and evidence remain intact.

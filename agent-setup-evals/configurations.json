@@ -9,7 +9,7 @@
       "~/.config/opencode/agents/premise_challenger.md",
       "~/.codex/agents/premise-challenger.toml",
       "~/.agents/skills/flutter-pty-debugging/SKILL.md",
-      "~/.agents/skills/read/SKILL.md"
+      "~/.agents/skills/read/SKILL.md", "~/.agents/skills/draft-for-others/SKILL.md"
     ]
   }
 }

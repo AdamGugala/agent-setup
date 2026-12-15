@@ -84,5 +84,17 @@
     "path": "/Users/adamgugala/GIT/_Edu/MEGA/S02E01/s02e01-transcript.md:14",
     "url": "https://github.com/MEGA-DOT-DEV/examples/tree/main/examples/prompt-eval-loop",
     "finding": "Evaluate tool behavior and responses, rerun after instruction/tool/model changes, separate calibration from transfer. The example's paid calls and automatic prompt rewriting are not imported."
+  },
+  "F1": {
+    "topic": "Drafts written for other people (clients, teammates, a manager)",
+    "nativeReferences": [],
+    "conversation": "Adam's local, untracked friction log, entries from 18 November to 14 December 2026 (about 19 entries across several client projects). Names and details are not copied here.",
+    "finding": "Drafts for clients and teammates were too long and restated every point; added obligations, deadlines and durations Adam never took on; described who does what on the client's side; addressed one person when several receive the email; included internal test data, hashes and technical details; used meta sentences about the message itself; credited decisions to the wrong party or date; and, when Adam asked whether a ready text was enough, answered with wording nitpicks. Adam's corrections: give the full text, say only what he said, keep it short and in his voice, explain each point plainly for the reader, and confirm a ready text unless something would make it fail."
+  },
+  "COURSE_S04E04": {
+    "path": "/Users/adamgugala/GIT/_Edu/MEGA/S04E04/s04e04-automating-work-beyond-code-build-guide.md:300-307",
+    "transcript": "/Users/adamgugala/GIT/_Edu/MEGA/S04E04/s04e04-transcript.md",
+    "nativeReferences": [],
+    "finding": "Check a draft twice: first the facts against what was looked up, then the prose alone for anything promised that nobody looked up or agreed to do. Internal notes stay out of the draft, and the person who asked for the draft decides whether to send it."
   }
 }
